@@ -1,0 +1,6 @@
+streamlit
+ibm-watsonx-ai
+pypdf
+python-dotenv
+requests
+beautifulsoup4
