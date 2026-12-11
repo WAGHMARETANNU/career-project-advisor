@@ -459,7 +459,7 @@ LIGHT_PALETTE = {
     "BTN_HOVER_TEXT": "#FFFFFF",
 }
 
-dark_mode = st.session_state.get("dark_mode", True)
+dark_mode = st.session_state.get("dark_mode", False)
 PALETTE = DARK_PALETTE if dark_mode else LIGHT_PALETTE
 
 CSS = """
@@ -625,7 +625,7 @@ st.markdown(
 )
 
 with st.sidebar:
-    st.toggle("Dark mode", value=True, key="dark_mode")
+    st.toggle("Dark mode", value=False, key="dark_mode")
     st.markdown("### Your details")
     pdf = st.file_uploader("Resume (PDF)", type=["pdf"])
     company = st.text_input("Target company", placeholder="e.g. Acme Logistics")
